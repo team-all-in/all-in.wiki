@@ -8,7 +8,7 @@
 [
   {
     "id": "メッセージのID",
-    "app": "discord" | "slack" | "github",
+    "app": "discord" | "slack",
     "sender_image": "画像URL",
     "sender_name": "送信者名",
     "content": "メッセージ内容",
