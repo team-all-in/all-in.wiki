@@ -1,10 +1,10 @@
 ## users(Supabaseで自動で作られる)
 * id (他のテーブルのuser_id)
 ## messages
-* id
+* id(PK)
 * user_id
-* discord_message_id
-* slack_message_id
+* app( discord | slack )
+* message_id( appのmessage_id )
 * sentiment
 * priority
 ## discord_settings
