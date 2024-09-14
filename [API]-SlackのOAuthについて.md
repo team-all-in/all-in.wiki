@@ -18,7 +18,7 @@ OAuth用のリンクをユーザーに踏ませることで、下記画面に遷
 
 ## token
 
-上記で取得したアクセストークン(code)を使って `https://slack.com/api/oauth.v2.access` にリクエストを送ることで、Slack botで様々な操作をするためのtokenとリフレッシュトークンが取得できる
+上記で取得したアクセストークン(code)を使って `https://slack.com/api/oauth.v2.access` にリクエストを送ることで、Slack botで様々な操作をするためのtokenとリフレッシュトークンが取得できます
 
 ### リクエストスキーマ
 ```json
