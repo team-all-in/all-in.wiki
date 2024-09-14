@@ -33,9 +33,9 @@ OAuth用のリンクをユーザーに踏ませることで、下記画面に遷
 ```json
 {
     "ok": true,
-    "access_token": "xoxe.xoxb-1-...", // botの操作で使うためのトークン. バックエンドに送ってほしい
+    "access_token": "xoxe.xoxb-1-...", // botの操作で使うためのトークン.  DBにぶち込む
     "expires_in": 43200, // 12 hours
-    "refresh_token": "xoxe-1-...",
+    "refresh_token": "xoxe-1-...",  // リフレッシュトークン. DBにぶち込む
     "token_type": "bot",
     "scope": "channels:history,channels:join,channels:read,chat:write,groups:history,groups:read,users:read",
     "bot_user_id": "U123456",
