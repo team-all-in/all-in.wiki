@@ -12,6 +12,7 @@
 * user_id
 * TOKEN（bot作成時に発行）
 ## slack_settings
+-- ほかに追加あるかも
 * id (slack_message_id)
 * user_id
 * access_token (botインストール時(OAuth)に発行)
