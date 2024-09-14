@@ -16,6 +16,32 @@
 }
 ```
 
+レスポンススキーマ
+
+```json
+{
+    "ok": true,
+    "access_token": "xoxe.xoxb-1-...", // New access token
+    "expires_in": 43200, // 12 hours
+    "refresh_token": "xoxe-1-...", // New refresh token
+    "token_type": "bot",
+    "scope": "commands,incoming-webhook",
+    "bot_user_id": "U123456",
+    "app_id": "A123456",
+    "authed_user": {
+        "id": "U07MEPH4AUA"
+    }
+    "team": {
+        "name": "Slack Softball Team",
+        "id": "T123456"
+    },
+    "enterprise": {
+        "name": null,
+        "id": "E12345678"
+    },
+}
+```
+
 - リフレッシュトークンは、 `https://slack.com/api/oauth.v2.access` に下記スキーマで送ることで、
 ```json
 {
