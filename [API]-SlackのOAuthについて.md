@@ -32,22 +32,23 @@
         "id": "U07MEPH4AUA"
     }
     "team": {
-        "name": "Slack Softball Team",
-        "id": "T123456"
+        "name": "All-in",
+        "id": "T07N3HCA1S4"
     },
-    "enterprise": {
-        "name": null,
-        "id": "E12345678"
-    },
+    "enterprise": "name": null,
+    "is_enterprise_install":false
 }
 ```
 
-- リフレッシュトークンは、 `https://slack.com/api/oauth.v2.access` に下記スキーマで送ることで、
+- リフレッシュトークンは、 `https://slack.com/api/oauth.v2.access` に下記スキーマで送ることで、新たなトークンとリフレッシュトークンが取得可能
 ```json
 {
   "client_id": <client_id>,
   "client_secret": <client_secret>,
-  "code": <access_token>,
+  "grant_type": "refresh_token",
+  "refresh_token": <refresh_token>
 }
 ```
 
+レスポンススキーマは先のとほぼ同じ
+違いとしては、authed_userがない
