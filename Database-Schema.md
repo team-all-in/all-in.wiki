@@ -8,7 +8,9 @@
 * sentiment
 * priority
 ## discord_settings
-* 調査待ち @アキ/中野暁登
+* id
+* user_id
+* TOKEN（bot作成時に発行）
 ## slack_settings
 * 調査待ち @やま / 山下竜之介
 ## github_settings
