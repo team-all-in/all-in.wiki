@@ -21,4 +21,5 @@
 ]
 ```
 
+このレスポンススキーマの前提として、slack, discordはそれぞれイベントをトリガーにメッセージを取得してDBに保存してあるというのが含まれてる? - naruse
 `sentiment`は[Unicode](https://ja.wikipedia.org/wiki/Unicode%E3%81%AEEmoji%E3%81%AE%E4%B8%80%E8%A6%A7#:~:text=%F0%9F%98%80-,U%2B1F600,-GRINNING%20FACE)で表せるもの使えばstringとしてレスポンスしてもいいと思ってる。
