@@ -1,4 +1,5 @@
-- OAuth用のリンクをユーザーに踏ませることで、下記画面に遷移する  
+
+- OAuth用のリンクをユーザーに踏ませることで、下記画面に遷移されます。
 `https://slack.com/oauth/v2/authorize?scope=channels:history,channels:join,channels:read,chat:write,groups:history,groups:read,users:read&user_scope=&redirect_uri={redirect_uri}&client_id={client_id}&client_secret={client_secret}`
   - scope周りは変わる可能性大
 - redirect_uri先に、アクセストークンがくっ付いたレスポンスが返ってくる
