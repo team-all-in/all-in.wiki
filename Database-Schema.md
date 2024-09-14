@@ -12,7 +12,9 @@
 * user_id
 * TOKEN（bot作成時に発行）
 ## slack_settings
-* 調査待ち @やま / 山下竜之介
+* id (slack_message_id)
+* user_id
+* access_token (botインストール時(OAuth)に発行)
 ## github_settings
 * id
 * user_id
