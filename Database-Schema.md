@@ -5,6 +5,7 @@
 * user_id
 * app( discord | slack )
 * message_id( appのmessage_id )
+* channel_id  -- slack用
 * sentiment
 * priority
 ## discord_settings
