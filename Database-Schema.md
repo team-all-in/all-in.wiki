@@ -14,7 +14,7 @@
 ## slack_settings
 * id
 * user_id
-* access_token (botインストール時(OAuth)に発行)
+* ~~access_token (botインストール時(OAuth)に発行)~~
 ## github_settings
 * id
 * user_id
