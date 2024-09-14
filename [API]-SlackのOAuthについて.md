@@ -1,14 +1,26 @@
+# OAuthの手順
 
-- OAuth用のリンクをユーザーに踏ませることで、下記画面に遷移されます。
-`https://slack.com/oauth/v2/authorize?scope=channels:history,channels:join,channels:read,chat:write,groups:history,groups:read,users:read&user_scope=&redirect_uri={redirect_uri}&client_id={client_id}&client_secret={client_secret}`
-  - scope周りは変わる可能性大
-- redirect_uri先に、アクセストークンがくっ付いたレスポンスが返ってくる
-  - 例) GET /?code=7751590341888.7714676090775.3ae2d5f2f16377a2d47f1e51f6231c16565d612a0da9b406a7ee3e1e6c424151&state=
+OAuth用のリンクをユーザーに踏ませることで、下記画面に遷移されます。
 
 <img width="75%" src="https://github.com/user-attachments/assets/0ea911b4-0a94-4ef5-b375-d60472d2b4a6">
 
-- このアクセストークン(code)を使って、`https://slack.com/api/oauth.v2.access` にリクエストを送ることで、Slack botで使えるtokenとリフレッシュトークンが取得できる
-リクエストスキーマ
+### OAuth用のリンク
+
+`https://slack.com/oauth/v2/authorize?scope=channels:history,channels:join,channels:read,chat:write,groups:history,groups:read,users:read&user_scope=&redirect_uri={redirect_uri}&client_id={client_id}&client_secret={client_secret}`
+- client_id, client_secret は、環境変数から取ってきます
+  - 両方とも開発者側で発行できる一意の文字列です
+  - ここから取ってこれます -> https://api.slack.com/apps/A07M0C1E95M/general
+- scope: botが操作できることを決めている部分
+  - ここは変わる可能性大です
+
+レスポンスとしては、`redirect_uri`に指定したurlにアクセストークン(code)がくっ付いたレスポンスが返ってきます
+- 例) GET `/?code=7751590341888.7714676090775.3ae2d5f2f16377a2d47f1e51f6231c16565d612a0da9b406a7ee3e1e6c424151&state=`
+
+## token
+
+上記で取得したアクセストークン(code)を使って `https://slack.com/api/oauth.v2.access` にリクエストを送ることで、Slack botで操作をするためのtokenとリフレッシュトークンが取得できる
+
+### リクエストスキーマ
 ```json
 {
   "client_id": <client_id>,
@@ -17,16 +29,15 @@
 }
 ```
 
-レスポンススキーマ
-
+### レスポンススキーマ
 ```json
 {
     "ok": true,
-    "access_token": "xoxe.xoxb-1-...", // New access token
+    "access_token": "xoxe.xoxb-1-...", // botの操作で使うためのトークン. バックエンドに送ってほしい
     "expires_in": 43200, // 12 hours
-    "refresh_token": "xoxe-1-...", // New refresh token
+    "refresh_token": "xoxe-1-...",
     "token_type": "bot",
-    "scope": "commands,incoming-webhook",
+    "scope": "channels:history,channels:join,channels:read,chat:write,groups:history,groups:read,users:read",
     "bot_user_id": "U123456",
     "app_id": "A123456",
     "authed_user": {
@@ -41,15 +52,16 @@
 }
 ```
 
-- リフレッシュトークンは、 `https://slack.com/api/oauth.v2.access` に下記スキーマで送ることで、新たなトークンとリフレッシュトークンが取得可能
+## リフレッシュトークン
+
+リフレッシュトークンは `https://slack.com/api/oauth.v2.access` に下記スキーマでリクエストを送ることで、新たなトークンとリフレッシュトークンが取得可能
 ```json
 {
   "client_id": <client_id>,
   "client_secret": <client_secret>,
   "grant_type": "refresh_token",
-  "refresh_token": <refresh_token>
+  "refresh_token": <refresh_token>  // 上記で発行したリフレッシュトークン
 }
 ```
 
-レスポンススキーマは先のとほぼ同じ
-違いとしては、authed_userがない
+レスポンススキーマは先のとほぼ同じで、違いとしては `authed_user` がないくらい
