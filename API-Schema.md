@@ -1,7 +1,7 @@
 ## メッセージ一覧 取得API
 ### Request
 認証: [アクセストークンによる認証](https://www.restack.io/docs/supabase-knowledge-supabase-verify-access-token) が必要
-```
+```json
 { 
   app: "discord" | "slack",
   message_id: "",
@@ -11,7 +11,7 @@
 の配列
 
 ### Response
-```
+```json
 [
   {
     "id": "メッセージのID",
