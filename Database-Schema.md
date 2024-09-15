@@ -27,3 +27,4 @@
 * id
 * user_id
 * slack_member_id
+* discord_???????_id
