@@ -7,8 +7,8 @@
 * server_id( appのserver_id )
 * message_id( appのmessage_id )
 * channel_id( appのchannel_id )
-* sentiment
-* priority
+* sentiment(絵文字)
+* priority(number)
 ## discord_settings
 * id
 * user_id
