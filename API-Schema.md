@@ -23,7 +23,7 @@
     "message_link": "元メッセージへのリンク",
     // "sentiment" : "絵文字？",  // フロントで取得してマージする
     // "priority": "low" | "medium" | "high" | "urgent" | "critical",  // フロントで取得してマージする
-    "send_at": "送信時間"
+    "send_at": "送信時間"  // unix timeで
   },
   // 複数のメッセージオブジェクト
 ]
