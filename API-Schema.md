@@ -5,6 +5,7 @@
 { 
   app: "discord" | "slack",
   message_id: "",
+  channel_id: "",
 }
 ```
 の配列
