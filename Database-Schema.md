@@ -12,11 +12,12 @@
 ## discord_settings
 * id
 * user_id
-* TOKEN（bot作成時に発行）
+* access_token
+* refresh_token
 ## slack_settings
 * id
 * user_id
-* TOKEN (SlackのBotを操作するためのtoken)
+* access_token
 * refresh_token
 ## github_settings
 * id
