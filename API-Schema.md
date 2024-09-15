@@ -7,9 +7,9 @@
 ```json
 { 
   "app": "discord | slack",
-  "server_id": "",
-  "message_id": "",
-  "channel_id": "",
+  "server_id": [""],
+  "message_id": [""],
+  "channel_id": [""],
 }
 ```
 の配列
