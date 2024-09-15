@@ -3,9 +3,9 @@
 認証: [アクセストークンによる認証](https://www.restack.io/docs/supabase-knowledge-supabase-verify-access-token) が必要
 ```json
 { 
-  app: "discord" | "slack",
-  message_id: "",
-  channel_id: "",
+  "app": "discord" | "slack",
+  "message_id": "",
+  "channel_id": "",
 }
 ```
 の配列
