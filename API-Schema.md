@@ -24,9 +24,7 @@
     "channel_name": "チャンネル名",
     "content": "メッセージ内容",
     "message_link": "元メッセージへのリンク",
-    // "sentiment" : "絵文字？",  // フロントで取得してマージする
-    // "priority": "low" | "medium" | "high" | "urgent" | "critical",  // フロントで取得してマージする
-    "send_at": "送信時間"  // unix timeで
+    "send_at": "送信時間"  // 例）2024-09-15T07:26:37Z
   },
   // 複数のメッセージオブジェクト
 ]
