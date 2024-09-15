@@ -4,6 +4,7 @@
 ```json
 { 
   "app": "discord" | "slack",
+  "server_id": "",
   "message_id": "",
   "channel_id": "",
 }
