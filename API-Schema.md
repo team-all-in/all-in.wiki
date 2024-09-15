@@ -20,8 +20,8 @@
     "sender_name": "送信者名",
     "content": "メッセージ内容",
     "message_link": "元メッセージへのリンク",
-    "sentiment" : "絵文字？",
-    "priority": "low" | "medium" | "high" | "urgent" | "critical",
+    // "sentiment" : "絵文字？",  // フロントで取得してマージする
+    // "priority": "low" | "medium" | "high" | "urgent" | "critical",  // フロントで取得してマージする
     "send_at": "送信時間"
   },
   // 複数のメッセージオブジェクト
