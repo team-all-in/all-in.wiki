@@ -1,8 +1,8 @@
 ## メッセージ一覧 取得API
 ### Request
-POST
+**POST**
 認証: [アクセストークンによる認証](https://www.restack.io/docs/supabase-knowledge-supabase-verify-access-token) が必要
-ヘッダーにアクセストークを付与し
+ヘッダーにアクセストークを付与
 ```json
 { 
   "app": "discord | slack",
