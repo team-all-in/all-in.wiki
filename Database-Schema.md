@@ -22,3 +22,7 @@
 * id
 * user_id
 * encrypt_pat_token
+## all-in-relation
+* id
+* user_id
+* slack_member_id
