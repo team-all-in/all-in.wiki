@@ -19,6 +19,8 @@
     "app": "discord" | "slack",
     "sender_image": "画像URL",
     "sender_name": "送信者名",
+    "server_image": "サーバーのアイコンURL"
+    "server_name": "サーバー名"
     "content": "メッセージ内容",
     "message_link": "元メッセージへのリンク",
     // "sentiment" : "絵文字？",  // フロントで取得してマージする
