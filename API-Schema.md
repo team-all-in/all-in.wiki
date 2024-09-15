@@ -5,12 +5,14 @@
 認証: [アクセストークンによる認証](https://www.restack.io/docs/supabase-knowledge-supabase-verify-access-token) が必要
 ヘッダーにアクセストークを付与
 ```json
-{ 
-  "app": "discord | slack",
-  "server_id": [""],
-  "message_id": [""],
-  "channel_id": [""],
-}
+[
+  { 
+    "app": "discord | slack",
+    "server_id": "",
+    "message_id": "",
+    "channel_id": "",
+  }
+]
 ```
 の配列
 
