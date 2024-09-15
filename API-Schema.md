@@ -1,6 +1,7 @@
 ## メッセージ一覧 取得API
 ### Request
 **POST**
+
 認証: [アクセストークンによる認証](https://www.restack.io/docs/supabase-knowledge-supabase-verify-access-token) が必要
 ヘッダーにアクセストークを付与
 ```json
