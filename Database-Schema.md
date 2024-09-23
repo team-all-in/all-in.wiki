@@ -9,6 +9,8 @@
 * channel_id( appのchannel_id )
 * sentiment(絵文字)
 * priority(number)
+* send_at
+* message_link
 ## discord_settings
 * id
 * user_id
